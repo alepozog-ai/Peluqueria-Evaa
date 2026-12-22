@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Propuesta de web para Peluquería Eva</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,400&family=Manrope:wght@400;600;700&display=swap">
+<style>
+:root{--ciruela:#3d1f3b;--rosa:#e7b7ac;--polvo:#f6eeec;--tinta:#22151f;--gris:#6d5b68}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--polvo);color:var(--tinta);font:16px/1.65 Manrope,system-ui,sans-serif}
+.w{max-width:1000px;margin:0 auto;padding-inline:20px}
+h1,h2,h3{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;line-height:1.1;margin:0}
+h1{font-size:clamp(3.2rem,11vw,7rem)}h1 em{font-weight:400;color:var(--rosa)}
+h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:26px}h3{font-size:1.45rem}
+header{background:var(--ciruela);color:var(--polvo)}
+header .w{display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center;padding-block:60px}
+header p{font-size:1.15rem}
+header svg{width:100%;max-width:280px;justify-self:center}
+.btn{display:inline-block;background:var(--rosa);color:var(--ciruela);border:0;border-radius:99px;padding:13px 28px;font:700 1rem Manrope,sans-serif;text-decoration:none;cursor:pointer}
+section{padding-block:60px}
+.serv{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 48px}
+.serv div{border-top:1px solid var(--rosa);padding-block:18px}
+.serv p{margin:6px 0 0;color:var(--gris)}
+#cita{background:#fff}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+label{display:grid;gap:4px;font-weight:600}
+input,select{font:inherit;padding:11px;border:1px solid #c9b5c5;border-radius:8px;background:#fff;color:var(--tinta);width:100%}
+textarea{font:inherit;width:100%;padding:12px;border:1px solid #c9b5c5;border-radius:8px;color:var(--tinta);resize:vertical}
+footer{background:var(--ciruela);color:var(--polvo);text-align:center;padding:26px 20px;font-size:.9rem}
+@media(max-width:700px){header .w{grid-template-columns:1fr}header svg{max-width:200px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="w">
+  <div>
+   <h1>Peluquería <em>Eva</em></h1>
+   <p>Tu peluquería de barrio en la calle Valmojado. Corte, color y peinado con trato cercano.</p>
+   <a class="btn" href="#cita">Pedir cita</a>
+  </div>
+  <svg viewBox="0 0 240 300" role="img" aria-label="Ilustración de unas tijeras">
+   <path d="M20 300V120a100 100 0 01200 0v180z" fill="none" stroke="#e7b7ac" stroke-width="2"/>
+   <g stroke="#f6eeec" stroke-width="7" stroke-linecap="round" fill="none"><path d="M78 65l72 150M162 65L90 215"/><circle cx="78" cy="237" r="25"/><circle cx="162" cy="237" r="25"/></g>
+   <circle cx="120" cy="152" r="6" fill="#e7b7ac"/>
+  </svg>
+ </div>
+</header>
+<main>
+<section><div class="w">
+ <h2>Servicios</h2>
+ <div class="serv">
+  <div><h3>Corte</h3><p>Mujer, hombre y niños, adaptado a tu pelo y a tu día a día.</p></div>
+  <div><h3>Color</h3><p>Tinte, cobertura de canas y matices.</p></div>
+  <div><h3>Mechas</h3><p>Reflejos y degradados para dar luz.</p></div>
+  <div><h3>Peinados</h3><p>Secado, ondas y recogidos para ocasiones especiales.</p></div>
+  <div><h3>Tratamientos</h3><p>Hidratación y reparación del cabello.</p></div>
+ </div>
+</div></section>
+<section id="cita"><div class="w">
+ <h2>Pide tu cita por teléfono</h2>
+ <p>Llámanos y buscamos el día y la hora que mejor te vengan.</p>
+ <p id="numero" style="font:700 clamp(2.4rem,11vw,4rem)/1.2 Manrope,system-ui,sans-serif;letter-spacing:.04em;color:#22151f;white-space:nowrap;user-select:all">646 841 297</p>
+ <a class="btn" id="llamar" href="tel:+34646841297">Llamar a la peluquería</a>
+</div></section>
+<section><div class="w">
+ <h2>Dónde estamos</h2>
+ <p>C. de Valmojado, 179<br>Latina, 28047 Madrid</p>
+ <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Peluquer%C3%ADa+Eva+C.+de+Valmojado+179+Madrid">Cómo llegar</a>
+</div></section>
+</main>
+<footer>Propuesta de diseño para Peluquería Eva. Servicios y horario pendientes de confirmar.</footer>
+<script>
+// Teléfono de la peluquería, sin prefijo ni espacios, por ejemplo '600000000'
+const TELEFONO='646841297';
+if(TELEFONO){
+ document.getElementById('numero').textContent=TELEFONO.replace(/(\d{3})(?=\d)/g,'$1 ');
+ document.getElementById('llamar').href='tel:+34'+TELEFONO;
+}
+</script>
+</body>
+</html>
